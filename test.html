@@ -150,6 +150,7 @@ body::before {
   justify-content: center;
   gap: 50px;
   padding-top: 120px;
+  padding-bottom: 110px;
   position: relative;
   z-index: 1;
 }
@@ -344,61 +345,85 @@ body::before {
 /* Music Player UI */
 .music-ui {
   position: fixed;
-  bottom: 20px;
-  right: 20px;
+  bottom: 12px;
+  right: 12px;
   display: flex;
   align-items: center;
-  gap: 10px;
-  background: rgba(250, 247, 255, 0.9);
+  gap: 6px;
+  background: rgba(250, 247, 255, 0.92);
   backdrop-filter: blur(8px);
   border: 1px solid var(--pink);
-  padding: 8px 14px;
-  border-radius: 30px;
-  box-shadow: 0 8px 24px #7e57c225;
+  padding: 5px 10px;
+  border-radius: 999px;
+  box-shadow: 0 6px 18px #7e57c225;
   z-index: 10;
-  font-size: 13px;
+  font-size: 11px;
   color: #4a3568;
 }
 .music-btn {
   background: var(--berry);
   color: #fff;
   border: 0;
-  width: 30px;
-  height: 30px;
+  width: 24px;
+  height: 24px;
   border-radius: 50%;
   display: grid;
   place-items: center;
   cursor: pointer;
-  font-size: 13px;
+  font-size: 10px;
+  flex: 0 0 auto;
   transition: background .2s;
 }
 .music-btn:hover { background: var(--rose); }
 .music-title {
   font-weight: 600;
   white-space: nowrap;
-  max-width: 120px;
+  max-width: 88px;
   overflow: hidden;
   text-overflow: ellipsis;
 }
 .vol-wrap {
   display: flex;
   align-items: center;
-  gap: 6px;
+  gap: 4px;
 }
 .vol-btn {
   background: none;
   border: 0;
   color: var(--berry);
   cursor: pointer;
-  font-size: 15px;
-  padding: 2px;
+  font-size: 12px;
+  padding: 0;
   display: grid;
   place-items: center;
 }
 #volume {
-  width: 68px;
+  width: 46px;
   accent-color: var(--berry);
   cursor: pointer;
+}
+
+@media (max-width: 520px) {
+  .stage {
+    gap: 32px;
+    padding-top: 84px;
+    padding-bottom: 96px;
+  }
+  .envelope {
+    width: min(360px, 90vw);
+  }
+  .music-ui {
+    bottom: 10px;
+    right: 10px;
+    padding: 5px 8px;
+    gap: 5px;
+  }
+  .music-title {
+    display: none;
+  }
+  #volume {
+    width: 40px;
+  }
 }
   </style>
   <script>
